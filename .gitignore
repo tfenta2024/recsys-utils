@@ -218,3 +218,4 @@ __marimo__/
 .streamlit/secrets.toml
 ml-100k/
 ml-100k.zip
+wget-log
